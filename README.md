@@ -2,6 +2,8 @@
 
 # 🤖 Discord Support, Verification & Moderation Bot
 
+> **Note:** This is an older Discord bot project of mine that I decided to clean up and release publicly. Feel free to use, modify, or build upon it for your own server!
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Nextcord](https://img.shields.io/badge/Nextcord-2.6%2B-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://docs.nextcord.dev/)
 [![License](https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge)](LICENSE)
