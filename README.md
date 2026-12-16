@@ -110,18 +110,6 @@ BOOST_BANNER_URL=
 WELCOME_BANNER_URL=
 ```
 
-> [!IMPORTANT]
-> Never commit your `.env` file or bot token to GitHub! Make sure `.env` is listed in your `.gitignore`:
-> ```gitignore
-> .env
-> __pycache__/
-> *.py[cod]
-> .venv/
-> venv/
-> ```
-
----
-
 ## 🎮 Commands
 
 | Command | Type | Required Permission | Description |
